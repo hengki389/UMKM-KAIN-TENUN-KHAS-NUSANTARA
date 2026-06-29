@@ -1,0 +1,52 @@
+/* Custom Green Palette Setup */
+:root {
+    --primary-green: #1E3F20;   /* Hijau gelap etnik */
+    --light-green: #2d5a30;     /* Hijau medium untuk latar belakang */
+    --accent-gold: #FFD45A;     /* Aksen warna kuning emas tenun */
+}
+
+/* Background & Body Adjustment */
+.bg-hijau-theme {
+    background-color: var(--light-green) !important;
+}
+
+.bg-dark-green {
+    background-color: var(--primary-green) !important;
+}
+
+/* Custom UI Component Adjustments */
+.hero-section {
+    min-height: 75vh;
+}
+
+.line-divider {
+    height: 4px;
+    width: 80px;
+    border-radius: 2px;
+}
+
+/* Input Fields overrides inside dark backgrounds */
+.form-control, .form-select {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff !important;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-color: var(--accent-gold);
+    box-shadow: 0 0 0 0.25rem rgba(255, 212, 90, 0.25);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Cards Modification */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3) !important;
+}
